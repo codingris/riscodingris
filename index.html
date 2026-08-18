@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio - Aris Yudistira Suherman</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @keyframes fadeInScale {
+            0% {
+                opacity: 0;
+                transform: scale(0.95);
+            }
+            100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+        .animate-splash {
+            animation: fadeInScale 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-indigo-500 selection:text-white">
+
+    <!-- MAIN CONTAINER -->
+    <main class="max-w-4xl mx-auto px-4 py-12 sm:px-6 lg:px-8 space-y-12">
+
+        <!-- HEADER / IDENTITY WITH SPLASH / FADE-IN ANIMATION -->
+        <header class="bg-slate-900 border border-slate-800 rounded-3xl p-8 flex flex-col sm:flex-row items-center gap-6 shadow-xl opacity-0 animate-splash">
+            <!-- FOTO PROFIL -->
+            <div class="w-32 h-32 rounded-2xl bg-slate-800 border border-slate-700 flex items-center justify-center flex-shrink-0 overflow-hidden relative shadow-inner">
+                <img src="photoprofile3.jpg" alt="Aris Yudistira Suherman" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+                <i class="fa-solid fa-user text-slate-600 text-5xl absolute -z-10"></i>
+            </div>
+
+            <div class="space-y-3 text-center sm:text-left flex-1">
+                <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-white">Aris Yudistira Suherman</h1>
+                <p class="text-indigo-400 font-medium">Information Systems Student &bull; Universitas Bina Sarana Informatika</p>
+                
+                <div class="flex flex-wrap justify-center sm:justify-start gap-4 text-xs text-slate-300 pt-2">
+                    <a href="https://wa.me/6283824089483" target="_blank" class="flex items-center gap-1.5 hover:text-indigo-400 transition">
+                        <i class="fa-brands fa-whatsapp text-indigo-400 text-sm"></i> 083824089483
+                    </a>
+                    <a href="mailto:arisydstr@gmail.com" class="flex items-center gap-1.5 hover:text-indigo-400 transition">
+                        <i class="fa-solid fa-envelope text-indigo-400"></i> arisydstr@gmail.com
+                    </a>
+                    <a href="https://www.instagram.com/arisydstr" target="_blank" class="flex items-center gap-1.5 hover:text-indigo-400 transition">
+                        <i class="fa-brands fa-instagram text-indigo-400"></i> @arisydstr
+                    </a>
+                </div>
+
+                <div class="flex flex-wrap justify-center sm:justify-start gap-3 pt-1">
+                    <a href="https://www.linkedin.com/in/aris-yudistira-suherman-80b295345" target="_blank" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs text-slate-200 transition flex items-center gap-1.5">
+                        <i class="fa-brands fa-linkedin text-indigo-400"></i> LinkedIn
+                    </a>
+                </div>
+            </div>
+        </header>
+
+        <!-- PROFILE -->
+        <section class="bg-slate-900 border border-slate-800 rounded-2xl p-6 sm:p-8 space-y-4">
+            <h2 class="text-xl font-bold text-white flex items-center gap-2 border-b border-slate-800 pb-3">
+                <i class="fa-solid fa-user-pen text-indigo-500"></i> Profile
+            </h2>
+            <p class="text-slate-300 text-sm leading-relaxed">
+                Active Information Systems student from the Faculty of Engineering & Informatics at Universitas Bina Sarana Informatika with a deep interest in software development, systems analysis, and database management. Actively involved in organizations and experienced in designing and implementing technology-based solutions to solve real-world problems.
+            </p>
+        </section>
+
+        <!-- EDUCATION -->
+        <section class="bg-slate-900 border border-slate-800 rounded-2xl p-6 sm:p-8 space-y-4">
+            <h2 class="text-xl font-bold text-white flex items-center gap-2 border-b border-slate-800 pb-3">
+                <i class="fa-solid fa-graduation-cap text-indigo-500"></i> Education
+            </h2>
+
+            <div class="space-y-2">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                    <h3 class="font-bold text-white text-base">42 Senior High School</h3>
+                    <span class="text-xs px-2.5 py-1 rounded-md bg-indigo-500/10 text-indigo-400 font-semibold w-fit">2021 - 2024</span>
+                </div>
+                <p class="text-xs text-slate-400">Graduated</p>
+            </div>
+
+            <div class="space-y-2">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                    <h3 class="font-bold text-white text-base">Universitas Bina Sarana Informatika</h3>
+                    <span class="text-xs px-2.5 py-1 rounded-md bg-indigo-500/10 text-indigo-400 font-semibold w-fit">2025 - Present</span>
+                </div>
+                <p class="text-xs text-slate-400">Active Student</p>
+            </div>
+        </section>
+
+        <!-- ORGANIZATIONAL & COMMITTEE EXPERIENCE -->
+        <section class="bg-slate-900 border border-slate-800 rounded-2xl p-6 sm:p-8 space-y-6">
+            <h2 class="text-xl font-bold text-white flex items-center gap-2 border-b border-slate-800 pb-3">
+                <i class="fa-solid fa-users text-indigo-500"></i> Organizational & Committee Experience
+            </h2>
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                        <h3 class="font-bold text-white text-base">Greater Family of UBSI Students Dewi Sartika (KBM UBSI Dewi Sartika)</h3>
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-indigo-500/10 text-indigo-400 font-semibold w-fit">2025 - Present</span>
+                    </div>
+                    <p class="text-xs text-indigo-300 font-semibold">Education & Creativity (PDK) Division Member</p>
+                    <ul class="text-xs text-slate-300 space-y-1.5 list-disc list-inside leading-relaxed pt-1">
+                        <li>Actively contribute to student development programs and organizational activities within KBM UBSI Dewi Sartika.</li>
+                        <li>Designed and executed work programs focused on improving academic capabilities, skills, and student creativity.</li>
+                        <li>Assist in planning and implementing educational, creative, and student development programs.</li>
+                        <li>Collaborated with the team in organizing training activities, workshops, or interactive discussions to support the development of student potential.</li>
+                        <li>Contribute to the development of program concepts, activity materials, and divisional work plans.</li>
+                        <li>Support the implementation of educational workshops, student discussions, and academic development programs.</li>
+                        <li>Participate in organizational coordination and communication between members and divisions.</li>
+                        <li>Develop leadership, teamwork, communication, project coordination, problem-solving, and time-management skills through organizational activities.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- WORK EXPERIENCE -->
+        <section class="bg-slate-900 border border-slate-800 rounded-2xl p-6 sm:p-8 space-y-6">
+            <h2 class="text-xl font-bold text-white flex items-center gap-2 border-b border-slate-800 pb-3">
+                <i class="fa-solid fa-briefcase text-indigo-500"></i> Work Experience
+            </h2>
+            <div class="space-y-6">
+                <div class="space-y-2">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                        <h3 class="font-bold text-white text-base">PT SAP (Satria Antaran Prima)</h3>
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-indigo-500/10 text-indigo-400 font-semibold w-fit">2023 - 2024</span>
+                    </div>
+                    <p class="text-xs text-indigo-300 font-semibold">Daily Worker</p>
+                    <ul class="text-xs text-slate-300 space-y-1.5 list-disc list-inside leading-relaxed pt-1">
+                        <li>Performed accurate and efficient goods and product packaging processes to ensure package safety before distribution.</li>
+                        <li>Executed incoming data processing (Entry Data Processing) into the system meticulously to minimize inventory or shipping record errors.</li>
+                        <li>Conducted rapid sorting of packages based on categories and destination regions to support daily logistics operational flow.</li>
+                    </ul>
+                </div>
+
+                <div class="space-y-2 pt-4 border-t border-slate-800/80">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                        <h3 class="font-bold text-white text-base">Shopee Express DC Cakung (SPX)</h3>
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-indigo-500/10 text-indigo-400 font-semibold w-fit">2024</span>
+                    </div>
+                    <p class="text-xs text-indigo-300 font-semibold">Daily Worker</p>
+                    <ul class="text-xs text-slate-300 space-y-1.5 list-disc list-inside leading-relaxed pt-1">
+                        <li>Managed and processed daily logistics data (Entry Data Processing) within the distribution center system with a high level of accuracy.</li>
+                        <li>Sorted packages on a large scale systematically according to courier delivery routes to accelerate distribution time.</li>
+                        <li>Ensured packaging and package handling processes complied with company standard operating procedures to prevent item damage.</li>
+                    </ul>
+                </div>
+
+                <div class="space-y-2 pt-4 border-t border-slate-800/80">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                        <h3 class="font-bold text-white text-base">Asian Food Market Blok M Event</h3>
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-indigo-500/10 text-indigo-400 font-semibold w-fit">2024</span>
+                    </div>
+                    <p class="text-xs text-indigo-300 font-semibold">Part Time Cashier</p>
+                    <ul class="text-xs text-slate-300 space-y-1.5 list-disc list-inside leading-relaxed pt-1">
+                        <li>Handled visitor payment transactions quickly, accurately, and friendly to maintain cash flow smoothness during the event.</li>
+                        <li>Conducted accurate daily financial recording and recapitalization to support transparency and financial reporting of the event.</li>
+                        <li>Provided good customer service by helping answer visitor inquiries regarding tenant products in the event area.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="bg-slate-900 border border-slate-800 rounded-2xl p-6 sm:p-8 space-y-6">
+            <h2 class="text-xl font-bold text-white flex items-center gap-2 border-b border-slate-800 pb-3">
+                <i class="fa-solid fa-diagram-project text-indigo-500"></i> Projects
+            </h2>
+            <div class="grid sm:grid-cols-2 gap-4 text-xs">
+                <!-- Project 1: Sobat Kopi -->
+                <div class="bg-slate-950 p-4 rounded-xl border border-slate-800 space-y-3 flex flex-col justify-between">
+                    <div class="space-y-2">
+                        <div class="flex justify-between items-start">
+                            <h3 class="font-bold text-white text-sm">Sobat Kopi Website</h3>
+                            <span class="text-indigo-400 font-semibold">2026</span>
+                        </div>
+                        <p class="text-slate-300 leading-relaxed">
+                            Platform web untuk kedai kopi dan katalog produk lokal yang dirancang untuk menampilkan berbagai pilihan menu kopi serta memberikan pengalaman pemesanan interaktif.
+                        </p>
+                        <div class="flex flex-wrap gap-1.5 pt-1">
+                            <span class="px-2 py-0.5 rounded bg-indigo-500/10 text-indigo-400 text-[10px] font-medium">HTML/CSS</span>
+                            <span class="px-2 py-0.5 rounded bg-indigo-500/10 text-indigo-400 text-[10px] font-medium">JavaScript</span>
+                            <span class="px-2 py-0.5 rounded bg-indigo-500/10 text-indigo-400 text-[10px] font-medium">Tailwind</span>
+                        </div>
+                    </div>
+                    <div class="pt-2 border-t border-slate-800/80 flex items-center justify-end">
+                        <a href="https://sobat-kopi.vercel.app" target="_blank" class="px-3 py-1.5 rounded bg-indigo-600 hover:bg-indigo-500 text-white font-medium flex items-center gap-1.5 transition">
+                            <i class="fa-solid fa-globe"></i> Kunjungi Vercel
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2: PTNER Group -->
+                <div class="bg-slate-950 p-4 rounded-xl border border-slate-800 space-y-3 flex flex-col justify-between">
+                    <div class="space-y-2">
+                        <div class="flex justify-between items-start">
+                            <h3 class="font-bold text-white text-sm">PTNER Group Company Profile</h3>
+                            <span class="text-indigo-400 font-semibold">2026</span>
+                        </div>
+                        <p class="text-slate-300 leading-relaxed">
+                            Website profil perusahaan profesional yang dibangun untuk mempresentasikan layanan korporat, portofolio bisnis, dan identitas merek secara efektif.
+                        </p>
+                        <div class="flex flex-wrap gap-1.5 pt-1">
+                            <span class="px-2 py-0.5 rounded bg-indigo-500/10 text-indigo-400 text-[10px] font-medium">Web Tech</span>
+                            <span class="px-2 py-0.5 rounded bg-indigo-500/10 text-indigo-400 text-[10px] font-medium">Responsive</span>
+                        </div>
+                    </div>
+                    <div class="pt-2 border-t border-slate-800/80 flex items-center justify-end">
+                        <a href="https://ptnergroup.vercel.app" target="_blank" class="px-3 py-1.5 rounded bg-indigo-600 hover:bg-indigo-500 text-white font-medium flex items-center gap-1.5 transition">
+                            <i class="fa-solid fa-globe"></i> Kunjungi Vercel
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 3: Web PMB ITJ -->
+                <div class="bg-slate-950 p-4 rounded-xl border border-slate-800 space-y-3 flex flex-col justify-between">
+                    <div class="space-y-2">
+                        <div class="flex justify-between items-start">
+                            <h3 class="font-bold text-white text-sm">Web PMB ITJ</h3>
+                            <span class="text-indigo-400 font-semibold">2025</span>
+                        </div>
+                        <p class="text-slate-300 leading-relaxed">
+                            Sistem aplikasi web Penerimaan Mahasiswa Baru (PMB) untuk mengelola alur pendaftaran calon mahasiswa dan portal informasi kampus.
+                        </p>
+                        <div class="flex flex-wrap gap-1.5 pt-1">
+                            <span class="px-2 py-0.5 rounded bg-indigo-500/10 text-indigo-400 text-[10px] font-medium">PHP</span>
+                            <span class="px-2 py-0.5 rounded bg-indigo-500/10 text-indigo-400 text-[10px] font-medium">Database</span>
+                        </div>
+                    </div>
+                    <div class="pt-2 border-t border-slate-800/80 flex items-center justify-end">
+                        <a href="https://web-pmb-itj.vercel.app" target="_blank" class="px-3 py-1.5 rounded bg-indigo-600 hover:bg-indigo-500 text-white font-medium flex items-center gap-1.5 transition">
+                            <i class="fa-solid fa-globe"></i> Kunjungi Vercel
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 4: Kedai Buah Bang Oman -->
+                <div class="bg-slate-950 p-4 rounded-xl border border-slate-800 space-y-3 flex flex-col justify-between">
+                    <div class="space-y-2">
+                        <div class="flex justify-between items-start">
+                            <h3 class="font-bold text-white text-sm">Kedai Buah Bang Oman</h3>
+                            <span class="text-indigo-400 font-semibold">2025</span>
+                        </div>
+                        <p class="text-slate-300 leading-relaxed">
+                            Toko digital dan platform katalog untuk bisnis buah segar lokal guna mempermudah penampilan produk dan interaksi pelanggan.
+                        </p>
+                        <div class="flex flex-wrap gap-1.5 pt-1">
+                            <span class="px-2 py-0.5 rounded bg-indigo-500/10 text-indigo-400 text-[10px] font-medium">Frontend</span>
+                            <span class="px-2 py-0.5 rounded bg-indigo-500/10 text-indigo-400 text-[10px] font-medium">UI/UX</span>
+                        </div>
+                    </div>
+                    <div class="pt-2 border-t border-slate-800/80 flex items-center justify-end">
+                        <a href="https://kedai-buah-bang-oman.vercel.app" target="_blank" class="px-3 py-1.5 rounded bg-indigo-600 hover:bg-indigo-500 text-white font-medium flex items-center gap-1.5 transition">
+                            <i class="fa-solid fa-globe"></i> Kunjungi Vercel
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 5: Nusa Networkindo -->
+                <div class="bg-slate-950 p-4 rounded-xl border border-slate-800 space-y-3 flex flex-col justify-between sm:col-span-2">
+                    <div class="space-y-2">
+                        <div class="flex justify-between items-start">
+                            <h3 class="font-bold text-white text-sm">Nusa Networkindo</h3>
+                            <span class="text-indigo-400 font-semibold">2025</span>
+                        </div>
+                        <p class="text-slate-300 leading-relaxed">
+                            Halaman landing page korporat dan penyedia layanan jaringan yang dirancang untuk menyoroti solusi networking, layanan IT, serta kredibilitas perusahaan.
+                        </p>
+                        <div class="flex flex-wrap gap-1.5 pt-1">
+                            <span class="px-2 py-0.5 rounded bg-indigo-500/10 text-indigo-400 text-[10px] font-medium">Web Development</span>
+                            <span class="px-2 py-0.5 rounded bg-indigo-500/10 text-indigo-400 text-[10px] font-medium">Tailwind CSS</span>
+                        </div>
+                    </div>
+                    <div class="pt-2 border-t border-slate-800/80 flex items-center justify-end">
+                        <a href="https://nusa-networkindo.vercel.app" target="_blank" class="px-3 py-1.5 rounded bg-indigo-600 hover:bg-indigo-500 text-white font-medium flex items-center gap-1.5 transition">
+                            <i class="fa-solid fa-globe"></i> Kunjungi Vercel
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section class="bg-slate-900 border border-slate-800 rounded-2xl p-6 sm:p-8 space-y-4">
+            <h2 class="text-xl font-bold text-white flex items-center gap-2 border-b border-slate-800 pb-3">
+                <i class="fa-solid fa-code text-indigo-500"></i> Skills
+            </h2>
+            <div class="grid sm:grid-cols-2 gap-4 text-xs">
+                <div class="bg-slate-950 p-4 rounded-xl border border-slate-800 space-y-1">
+                    <span class="font-bold text-indigo-400 block">Software Engineering</span>
+                    <p class="text-slate-300 leading-relaxed">Software design & development, implementation of RESTful API architecture, version control management (Git/GitHub), deployment via Vercel, application of Agile/Scrum methods, and system testing (Unit Testing).</p>
+                </div>
+                <div class="bg-slate-950 p-4 rounded-xl border border-slate-800 space-y-1">
+                    <span class="font-bold text-indigo-400 block">Data & Database</span>
+                    <p class="text-slate-300 leading-relaxed">Relational database management (MySQL, PostgreSQL), Data Modeling design, Redis implementation for caching, and data processing through ETL (Extract, Transform, Load) processes.</p>
+                </div>
+                <div class="bg-slate-950 p-4 rounded-xl border border-slate-800 space-y-1">
+                    <span class="font-bold text-indigo-400 block">Cloud, Tools & Design</span>
+                    <p class="text-slate-300 leading-relaxed">Operation of AWS cloud services (EC2, S3), Docker container management, CI/CD automation (GitHub Actions), API testing using Postman, and interface design and visual material creation using Figma and Canva.</p>
+                </div>
+                <div class="bg-slate-950 p-4 rounded-xl border border-slate-800 space-y-1">
+                    <span class="font-bold text-indigo-400 block">Development & Productivity Tools</span>
+                    <p class="text-slate-300 leading-relaxed">Use of Visual Studio Code as the primary Code Editor, and mastery of office applications (Microsoft Word, Excel, and PowerPoint) for documentation and reporting.</p>
+                </div>
+                <div class="bg-slate-950 p-4 rounded-xl border border-slate-800 space-y-1">
+                    <span class="font-bold text-indigo-400 block">Systems Analysis</span>
+                    <p class="text-slate-300 leading-relaxed">Business process modeling using BPMN and UML (Use Case, Sequence, Activity Diagram), Requirement Gathering, and execution of UAT (User Acceptance Testing).</p>
+                </div>
+                <div class="bg-slate-950 p-4 rounded-xl border border-slate-800 space-y-1">
+                    <span class="font-bold text-indigo-400 block">Programming Languages & Frameworks</span>
+                    <p class="text-slate-300 leading-relaxed">Mastery of Python, Java, PHP, JavaScript, and SQL programming languages, as well as web-based application development using Laravel, HTML, and CSS.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CERTIFICATIONS, TRAINING, & ACTIVITIES -->
+        <section class="bg-slate-900 border border-slate-800 rounded-2xl p-6 sm:p-8 space-y-4">
+            <h2 class="text-xl font-bold text-white flex items-center gap-2 border-b border-slate-800 pb-3">
+                <i class="fa-solid fa-certificate text-indigo-500"></i> Certifications, Training, & Activities
+            </h2>
+            <div class="space-y-4 text-xs">
+                <div class="border-b border-slate-800/60 pb-3 space-y-1">
+                    <div class="flex justify-between items-start">
+                        <span class="font-bold text-white text-sm">Database Programming with SQL | Oracle Academy</span>
+                        <span class="text-indigo-400 font-semibold">July 2026</span>
+                    </div>
+                    <p class="text-slate-300">Completed a comprehensive course and database programming training using SQL in Indonesian.</p>
+                </div>
+
+                <div class="border-b border-slate-800/60 pb-3 space-y-1">
+                    <div class="flex justify-between items-start">
+                        <span class="font-bold text-white text-sm">Capital Market School by Phillip Sekuritas Indonesia</span>
+                        <span class="text-indigo-400 font-semibold">December 2025</span>
+                    </div>
+                    <p class="text-slate-300">Participated in an education and capital market training program to improve basic understanding of investment and finance.</p>
+                </div>
+
+                <div class="space-y-1">
+                    <div class="flex justify-between items-start">
+                        <span class="font-bold text-white text-sm">Mandatory Entrepreneur Seminar | BSI Entrepreneur Center (BEC)</span>
+                        <span class="text-indigo-400 font-semibold">October 2025</span>
+                    </div>
+                    <p class="text-slate-300">Participated in an entrepreneurship seminar themed "Set Up Your Mind to be a Young Entrepreneur" at UBSI Kalimalang Campus.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- LANGUAGES -->
+        <section class="bg-slate-900 border border-slate-800 rounded-2xl p-6 sm:p-8 space-y-3">
+            <h2 class="text-xl font-bold text-white flex items-center gap-2 border-b border-slate-800 pb-3">
+                <i class="fa-solid fa-language text-indigo-500"></i> Languages
+            </h2>
+            <div class="flex flex-wrap gap-2 text-xs">
+                <span class="px-3 py-1.5 bg-slate-800 rounded-lg text-slate-200">Indonesian</span>
+                <span class="px-3 py-1.5 bg-slate-800 rounded-lg text-slate-200">English</span>
+                <span class="px-3 py-1.5 bg-slate-800 rounded-lg text-slate-200">German</span>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>
+
+
+
+
+
+
+
